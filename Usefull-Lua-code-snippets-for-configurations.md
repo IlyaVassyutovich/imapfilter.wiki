@@ -1,4 +1,4 @@
-This page, as the only page, is intended to collect Lua code snippets which may come useful when writing `config.lua`. If you think the WiKi should include other pages on different subjects, feel free to make the Home page only a table of contents and put the original content in a separate page.
+This page, is meant for users of imapfilter to add Lua code snippets which may come useful for everyone when writing their `config.lua`.
 
 # Getting all messages in a thread
 
