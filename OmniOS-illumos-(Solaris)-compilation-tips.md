@@ -4,5 +4,7 @@ The following tip has been tested successfully at the end of 2016. No more tests
 *     modify Makefile with:
 
 `CC = gcc`
+
 `MYLIBS = -lsocket`
+
 `LIBDIRS = -L/usr/local/lib`
