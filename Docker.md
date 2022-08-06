@@ -1,5 +1,3 @@
-# Docker
-
 Here's an example `Dockerfile`, that grabs the latest imapfilter source code from Git, and builds it:
 
 ```dockerfile
